@@ -1,153 +1,393 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Danish Amir — Python Developer portfolio. Python, machine learning, and software projects.">
-  <title>Danish Amir | Python Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <meta name="description" content="Danish Amir - Python Developer and AI/ML Enthusiast. Explore my projects in Python, Generative AI and Machine Learning.">
+
+  <title>Danish Amir | Python Developer & AI/ML</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">DA<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <div class="nav-links" id="navLinks">
+
+  <header class="container">
+    <nav class="navbar">
+      <a href="#home" class="logo">DANISH<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a class="nav-cta" href="#contact">Contact</a>
+        <a href="#contact">Contact</a>
       </div>
     </nav>
   </header>
 
   <main>
+
+    <!-- HERO SECTION -->
     <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> OPEN TO ENTRY-LEVEL OPPORTUNITIES</p>
-        <h1>Hi, I'm <span>Danish Amir.</span><br>Python Developer.</h1>
-        <p class="hero-text">I build with Python and explore how software development and machine learning can solve practical problems.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button secondary" href="mailto:amird8654@gmail.com">Email me</a>
-        </div>
-        <div class="quick-facts">
-          <div><strong>8.84</strong><span>BCA CGPA</span></div>
-          <div><strong>Python</strong><span>Core focus</span></div>
-          <div><strong>Jamshedpur</strong><span>India</span></div>
-        </div>
-      </div>
-      <div class="hero-card">
-        <div class="code-top"><span></span><span></span><span></span><small>about_me.py</small></div>
-        <pre><code><i>class</i> Developer:
-    name = <b>"Danish Amir"</b>
-    focus = [
-        <b>"Python"</b>,
-        <b>"Backend Development"</b>,
-        <b>"AI / Machine Learning"</b>
-    ]
 
-    <i>def</i> build(self):
-        <i>return</i> <b>"Useful software"</b></code></pre>
-        <div class="code-foot"><span>Learning · Building · Improving</span><span>●</span></div>
+      <p class="eyebrow">PYTHON DEVELOPER | AI/ML ENTHUSIAST</p>
+
+      <h1>
+        Hi, I'm <span>Danish Amir.</span>
+        <br>
+        I build with Python & AI.
+      </h1>
+
+      <p class="hero-description">
+        A passionate BCA Artificial Intelligence graduate interested in
+        Python development, Machine Learning and Generative AI.
+        I enjoy learning, building projects and solving real-world problems
+        through technology.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="button primary">Explore My Projects</a>
+
+        <a href="https://github.com/amird8654-art"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="button secondary">
+          GitHub Profile ↗
+        </a>
       </div>
+
+      <p class="availability">
+        Open to Python Developer and AI/ML opportunities
+      </p>
+
     </section>
 
+
+    <!-- ABOUT SECTION -->
     <section class="section container" id="about">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about me</h2></div>
-      <div class="about-grid">
-        <p class="about-lead">I’m a BCA (Artificial Intelligence) graduate from Arka Jain University with a CGPA of 8.84.</p>
-        <div class="about-detail">
-          <p>I have internship exposure to enterprise IT and Zscaler Private Access (ZPA) at Tata BlueScope Steel. I’m strengthening my Python development skills and building practical projects while continuing to learn machine learning.</p>
-          <p>I enjoy learning by building, understanding how systems work, and improving through hands-on practice.</p>
-          <div class="tags"><span>Problem solving</span><span>Continuous learning</span><span>Team collaboration</span></div>
-        </div>
+
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>About Me</h2>
       </div>
+
+      <p>
+        I am a BCA Artificial Intelligence graduate with an interest in
+        Python programming, Machine Learning and Generative AI.
+        I have hands-on experience building projects using Python,
+        Streamlit, Google Gemini and other technologies.
+      </p>
+
+      <p>
+        My goal is to grow as a Python Developer and AI/ML professional
+        by continuously improving my programming skills and creating
+        practical applications.
+      </p>
+
+      <div class="about-details">
+        <p><strong>Education:</strong> BCA in Artificial Intelligence</p>
+        <p><strong>University:</strong> Arka Jain University</p>
+        <p><strong>CGPA:</strong> 8.84</p>
+        <p><strong>Internship Exposure:</strong> Tata BlueScope Steel</p>
+        <p><strong>Primary Language:</strong> Python</p>
+      </div>
+
     </section>
 
-    <section class="section section-soft" id="skills">
-      <div class="container">
-        <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills I'm building with</h2></div>
-        <div class="skills-grid">
-          <article class="skill-card"><div class="skill-icon">Py</div><h3>Programming</h3><p>Python</p></article>
-          <article class="skill-card"><div class="skill-icon">DS</div><h3>Data & ML</h3><p>NumPy · Pandas · Scikit-learn · ML fundamentals</p></article>
-          <article class="skill-card"><div class="skill-icon">Web</div><h3>Web fundamentals</h3><p>HTML5 · CSS</p></article>
-          <article class="skill-card"><div class="skill-icon">IT</div><h3>Additional exposure</h3><p>Data analytics · Prompt engineering · Network security / ZPA</p></article>
-        </div>
-        <p class="small-note">Skills shown reflect my current learning and practical exposure. I’m continuing to develop them through projects.</p>
+
+    <!-- SKILLS SECTION -->
+    <section class="section container" id="skills">
+
+      <div class="section-heading">
+        <p class="eyebrow">02 / TECHNICAL SKILLS</p>
+        <h2>My Skills</h2>
+        <p class="section-intro">
+          Technologies and concepts I have been learning and applying
+          through practical projects.
+        </p>
       </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <h3>Programming</h3>
+          <p>Python, C, C++</p>
+        </article>
+
+        <article class="skill-card">
+          <h3>AI & Machine Learning</h3>
+          <p>Scikit-learn, Pandas, NumPy, Machine Learning Fundamentals</p>
+        </article>
+
+        <article class="skill-card">
+          <h3>Generative AI</h3>
+          <p>Google Gemini API, RAG Fundamentals, Prompt Engineering</p>
+        </article>
+
+        <article class="skill-card">
+          <h3>Web Development</h3>
+          <p>HTML5, CSS3, JavaScript Fundamentals</p>
+        </article>
+
+        <article class="skill-card">
+          <h3>Tools & Platforms</h3>
+          <p>Git, GitHub, Streamlit, Supabase</p>
+        </article>
+
+        <article class="skill-card">
+          <h3>Core Concepts</h3>
+          <p>OOP, Data Structures, Problem Solving, SQL Fundamentals</p>
+        </article>
+
+      </div>
+
     </section>
 
+
+    <!-- PROJECTS SECTION -->
     <section class="section container" id="projects">
-      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects & practice</h2><p class="section-intro">A selection of work and learning projects. More details and code links will be added as they are published.</p></div>
+
+      <div class="section-heading">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>My Projects</h2>
+        <p class="section-intro">
+          Practical projects demonstrating my learning and interest
+          in Python, Artificial Intelligence and Machine Learning.
+        </p>
+      </div>
+
       <div class="projects-grid">
+
+        <!-- PROJECT 1 -->
         <article class="project-card featured">
-          <div class="project-top"><span class="project-label">MACHINE LEARNING · PRACTICE PROJECT</span><span class="project-number">01</span></div>
-          <h3>Spam Message Classifier</h3>
-          <p>A text-classification project that predicts whether a message is Spam or Not Spam.</p>
-          <div class="project-tech"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>CountVectorizer</span><span>Logistic Regression</span></div>
-          <p class="project-status">Learning project · Add repository link when published</p>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-label">WEB DEVELOPMENT</span><span class="project-number">02</span></div>
-          <h3>Job Board Platform</h3>
-          <p>A platform designed to display and organize job listings, with an interface for browsing opportunities and viewing job details.</p>
-          <div class="project-tech"><span>Technologies to be confirmed</span></div>
-          <p class="project-status">Project · Add stack, features and repository link</p>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-label">GENERATIVE AI · IN PROGRESS</span><span class="project-number">03</span></div>
-          <h3>Mini RAG AI Assistant</h3>
-          <p>An in-progress document question-answering application exploring retrieval-augmented generation.</p>
-          <div class="project-tech"><span>Python</span><span>Streamlit</span><span>Gemini API</span><span>Supabase</span></div>
-          <p class="project-status">In progress · Not presented as a completed product</p>
-        </article>
-      </div>
-    </section>
 
-    <section class="section section-soft" id="experience">
-      <div class="container">
-        <div class="section-heading"><p class="eyebrow">04 / EXPERIENCE</p><h2>Internship experience</h2></div>
-        <article class="experience-card">
-          <div class="experience-date">JUN – JUL 2025<br><span>1.5 months</span></div>
-          <div class="experience-content">
-            <h3>IT Intern <span>· Tata BlueScope Steel</span></h3>
-            <p class="muted">Jamshedpur, Jharkhand</p>
-            <ul>
-              <li>Worked with Zscaler Private Access (ZPA), a cloud-based Zero Trust Network Access solution.</li>
-              <li>Gained exposure to enterprise cybersecurity and private network access infrastructure.</li>
-              <li>Collaborated with the IT team to understand deployment concepts, policy configuration and monitoring.</li>
-            </ul>
+          <div class="project-top">
+            <span class="project-label">GENERATIVE AI</span>
+            <span class="project-number">01</span>
           </div>
+
+          <h3>Mini RAG AI Assistant</h3>
+
+          <p>
+            A document question-answering application that explores
+            Retrieval-Augmented Generation (RAG), allowing users to
+            interact with information from uploaded documents.
+          </p>
+
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Streamlit</span>
+            <span>Gemini API</span>
+            <span>Supabase</span>
+          </div>
+
+          <div class="project-links">
+
+            <a class="button primary"
+               href="https://danish-rag-ai.streamlit.app/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Live Demo ↗
+            </a>
+
+            <a class="button secondary"
+               href="https://github.com/amird8654-art/mini-rag-ai-assistant"
+               target="_blank"
+               rel="noopener noreferrer">
+              Source Code ↗
+            </a>
+
+          </div>
+
+          <p class="project-status">
+            In progress · Features under development
+          </p>
+
         </article>
+
+
+        <!-- PROJECT 2 -->
+        <article class="project-card">
+
+          <div class="project-top">
+            <span class="project-label">GENERATIVE AI</span>
+            <span class="project-number">02</span>
+          </div>
+
+          <h3>DAK Resume AI</h3>
+
+          <p>
+            An AI-powered resume analysis application that reviews
+            PDF resumes against job descriptions and provides
+            improvement suggestions.
+          </p>
+
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Streamlit</span>
+            <span>Google Gemini</span>
+            <span>PyPDF</span>
+          </div>
+
+          <div class="project-links">
+
+            <a class="button primary"
+               href="https://unemsadrgckexvsgmhm4py.streamlit.app/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Live Demo ↗
+            </a>
+
+            <a class="button secondary"
+               href="https://github.com/amird8654-art/-DAK-RESUME-AI"
+               target="_blank"
+               rel="noopener noreferrer">
+              Source Code ↗
+            </a>
+
+          </div>
+
+          <p class="project-status">
+            AI resume analysis project
+          </p>
+
+        </article>
+
+
+        <!-- PROJECT 3 -->
+        <article class="project-card">
+
+          <div class="project-top">
+            <span class="project-label">MACHINE LEARNING</span>
+            <span class="project-number">03</span>
+          </div>
+
+          <h3>Spam Message Classifier</h3>
+
+          <p>
+            A machine learning text-classification project that
+            predicts whether a message is Spam or Not Spam using
+            text processing and classification algorithms.
+          </p>
+
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>Scikit-learn</span>
+            <span>CountVectorizer</span>
+            <span>Logistic Regression</span>
+          </div>
+
+          <p class="project-status">
+            Learning project · Repository link coming soon
+          </p>
+
+        </article>
+
+
+        <!-- PROJECT 4 -->
+        <article class="project-card">
+
+          <div class="project-top">
+            <span class="project-label">WEB DEVELOPMENT</span>
+            <span class="project-number">04</span>
+          </div>
+
+          <h3>Job Board Platform</h3>
+
+          <p>
+            A planned web platform for browsing job listings,
+            exploring opportunities and viewing job details.
+          </p>
+
+          <div class="project-tech">
+            <span>Web Development</span>
+            <span>Technology stack to be decided</span>
+          </div>
+
+          <p class="project-status">
+            Planned project · Development details coming soon
+          </p>
+
+        </article>
+
       </div>
+
     </section>
 
-    <section class="section container" id="education">
-      <div class="section-heading"><p class="eyebrow">05 / EDUCATION</p><h2>Education</h2></div>
-      <div class="education-list">
-        <div><span class="education-year">2023—2026</span><div><h3>Bachelor of Computer Applications (Artificial Intelligence)</h3><p>Arka Jain University</p></div><strong>8.84 CGPA</strong></div>
-        <div><span class="education-year">2023</span><div><h3>Intermediate (Class XII)</h3><p>Kolhan Inter College</p></div><strong>76.25%</strong></div>
-        <div><span class="education-year">2021</span><div><h3>Matriculation (Class X)</h3><p>Narbheram Hansraj English School</p></div><strong>89.8%</strong></div>
+
+    <!-- EXPERIENCE SECTION -->
+    <section class="section container" id="experience">
+
+      <div class="section-heading">
+        <p class="eyebrow">04 / EXPERIENCE</p>
+        <h2>Internship Exposure</h2>
       </div>
+
+      <article class="project-card">
+        <h3>Tata BlueScope Steel</h3>
+        <p>
+          Gained industry exposure through a 1.5-month internship
+          involving a ZPA project and Generative AI-related learning.
+        </p>
+      </article>
+
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner">
-        <p class="eyebrow">06 / GET IN TOUCH</p>
-        <h2>Let's build something<br><span>useful together.</span></h2>
-        <p>I'm interested in entry-level Python Developer opportunities and learning-focused teams.</p>
-        <a class="button light" href="mailto:amird8654@gmail.com">amird8654@gmail.com <span>↗</span></a>
-        <div class="contact-meta"><span>Jamshedpur, Jharkhand, India</span><a href="tel:+919204637357">+91 92046 37357</a></div>
+
+    <!-- CONTACT SECTION -->
+    <section class="section container" id="contact">
+
+      <div class="section-heading">
+        <p class="eyebrow">05 / GET IN TOUCH</p>
+        <h2>Let's Connect</h2>
       </div>
+
+      <p>
+        I am interested in opportunities related to Python Development,
+        Artificial Intelligence and Machine Learning.
+      </p>
+
+      <div class="contact-links">
+
+        <a class="button primary"
+           href="https://github.com/amird8654-art"
+           target="_blank"
+           rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+
+        <a class="button secondary"
+           href="https://www.linkedin.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
+
+      </div>
+
     </section>
+
   </main>
 
-  <footer class="footer"><div class="container"><span>© <span id="year"></span> Danish Amir</span><span>Built with HTML, CSS & JavaScript</span><a href="#home">Back to top ↑</a></div></footer>
+
+  <!-- FOOTER -->
+  <footer class="footer container">
+
+    <p>
+      © 2026 Danish Amir. All Rights Reserved.
+    </p>
+
+    <p>
+      Built with HTML, CSS and JavaScript.
+    </p>
+
+  </footer>
+
   <script src="script.js"></script>
+
 </body>
 </html>
