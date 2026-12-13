@@ -343,6 +343,117 @@
         padding: 55px 0;
       }
     }
+/* ORIGINAL BLUE THEME */
+.brand span,
+.hero h1 span {
+  color: #176b87;
+}
+
+.nav-links a:hover {
+  color: #176b87;
+}
+
+.nav-cta {
+  border-color: #b8cbd5;
+  color: #0d4e68;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f1f6f8, #fbfcfd);
+}
+
+.tag {
+  background: #eaf3f6;
+  color: #0d4e68;
+}
+
+.btn {
+  background: #176b87;
+  color: white;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #0d4e68;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #b8cbd5;
+  color: #0d4e68;
+}
+
+/* HERO PHOTO LAYOUT */
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  height: 420px;
+  object-fit: cover;
+  object-position: center 25%;
+  justify-self: end;
+  border: 4px solid white;
+  border-radius: 14px;
+  box-shadow: 0 20px 45px rgba(19, 43, 59, 0.15);
+}
+
+/* PROJECT BADGE */
+.project-badge {
+  background: #eaf3f6;
+  color: #0d4e68;
+  border-color: #b8cbd5;
+}
+
+/* PROJECT BUTTONS */
+.project-links a {
+  display: inline-block;
+  padding: 10px 15px;
+  border-radius: 7px;
+  background: #176b87;
+  color: white;
+  transition: 0.2s;
+}
+
+.project-links a:hover {
+  background: #0d4e68;
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.coming-soon {
+  background: #f1f6f8;
+}
+
+/* CONTACT */
+.contact-box {
+  background: #f1f6f8;
+}
+
+/* RESPONSIVE PHOTO */
+@media(max-width: 700px) {
+  .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .profile-photo {
+    justify-self: center;
+    max-width: 300px;
+    height: 350px;
+  }
+}
   </style>
 </head>
 
@@ -379,10 +490,13 @@
 
   <!-- HERO -->
 
-  <main>
+<main>
 
-    <section class="hero" id="home">
-      <div class="container">
+  <section class="hero" id="home">
+    <div class="container">
+
+      <div class="hero-layout">
+
         <div class="hero-content">
 
           <span class="tag">
@@ -392,6 +506,39 @@
           <h1>
             Hi, I'm Danish <span>Amir.</span>
           </h1>
+
+          <p>
+            I build Python applications and explore Artificial
+            Intelligence, Machine Learning and Generative AI.
+            I enjoy turning ideas into practical projects
+            and continuously improving my development skills.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn">
+              Explore My Projects
+            </a>
+
+            <a
+              href="https://github.com/amird8654-art"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline">
+              Visit GitHub
+            </a>
+          </div>
+
+        </div>
+
+        <img
+          src="profile.webp"
+          alt="Danish Amir - Python Developer"
+          class="profile-photo">
+
+      </div>
+
+    </div>
+  </section>
 
           <p>
             I build Python applications and explore Artificial
@@ -521,9 +668,9 @@
           <article class="project-card">
 
             <h3 class="project-title">
-              Mini RAG AI Assistant
-              <span class="project-badge">DAK.AI</span>
-            </h3>
+  Mini RAG AI Assistant
+  <span class="project-badge">DAK.AI</span>
+</h3>
 
             <p>
               An AI-powered document assistant built around
@@ -554,7 +701,7 @@
           <article class="project-card">
 
             <h3 class="project-title">
-              DAK Resume AI
+              DAK-Resume-AI <span class="project-badge">DRAI</span>
             </h3>
 
             <p>
