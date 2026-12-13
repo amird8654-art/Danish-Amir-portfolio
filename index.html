@@ -4,901 +4,271 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta name="description" content="Danish Amir - Python Developer and AI/ML Enthusiast. Explore my projects in Python, Generative AI and Machine Learning.">
-
+  <meta name="description" content="Danish Amir - Python Developer and AI/ML Enthusiast.">
   <title>Danish Amir | Python Developer & AI/ML</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 85px;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: #f8fafc;
-      color: #17232f;
-      line-height: 1.7;
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .container {
-      width: min(1100px, 90%);
-      margin: auto;
-    }
-
-    /* NAVIGATION */
-
-    .site-header {
-      background: rgba(255,255,255,0.96);
-      border-bottom: 1px solid #e2e9ee;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .nav {
-      min-height: 75px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .brand {
-      font-size: 25px;
-      font-weight: bold;
-      letter-spacing: -1px;
-    }
-
-    .brand span {
-      color: #20a99a;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 25px;
-      font-size: 14px;
-      font-weight: bold;
-    }
-
-    .nav-links a:hover {
-      color: #20a99a;
-    }
-
-    .nav-cta {
-      padding: 9px 16px;
-      border: 1px solid #20a99a;
-      border-radius: 7px;
-      color: #168879;
-    }
-
-    .menu-toggle {
-      display: none;
-      background: none;
-      border: none;
-      font-size: 27px;
-      cursor: pointer;
-    }
-
-    /* HERO */
-
-    .hero {
-      padding: 100px 0;
-      background: linear-gradient(135deg, #effafa, #f8fafc);
-    }
-
-    .hero-content {
-      max-width: 750px;
-    }
-
-    .tag {
-      display: inline-block;
-      padding: 7px 14px;
-      background: #dff7f2;
-      color: #168879;
-      border-radius: 30px;
-      font-size: 13px;
-      font-weight: bold;
-      margin-bottom: 20px;
-    }
-
-    .hero h1 {
-      font-size: clamp(38px, 7vw, 65px);
-      line-height: 1.15;
-      margin-bottom: 18px;
-    }
-
-    .hero h1 span {
-      color: #20a99a;
-    }
-
-    .hero p {
-      color: #647383;
-      font-size: 17px;
-      max-width: 650px;
-      margin-bottom: 28px;
-    }
-
-    .hero-buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 12px 22px;
-      border-radius: 7px;
-      font-weight: bold;
-      background: #20a99a;
-      color: white;
-    }
-
-    .btn-outline {
-      background: transparent;
-      border: 1px solid #20a99a;
-      color: #168879;
-    }
-
-    /* SECTIONS */
-
-    section {
-      padding: 75px 0;
-    }
-
-    .section-title {
-      font-size: 32px;
-      margin-bottom: 12px;
-    }
-
-    .section-description {
-      color: #647383;
-      margin-bottom: 30px;
-    }
-
-    /* ABOUT */
-
-    .about-box {
-      background: white;
-      border: 1px solid #e2e9ee;
-      padding: 30px;
-      border-radius: 12px;
-    }
-
-    .about-box p {
-      color: #647383;
-      margin-bottom: 12px;
-    }
-
-    /* SKILLS */
-
-    .skills-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .skill {
-      background: white;
-      border: 1px solid #dce7eb;
-      border-radius: 7px;
-      padding: 10px 17px;
-      font-size: 14px;
-      font-weight: bold;
-    }
-
-    /* PROJECTS */
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 22px;
-    }
-
-    .project-card {
-      background: white;
-      border: 1px solid #e2e9ee;
-      border-radius: 12px;
-      padding: 25px;
-      transition: 0.25s;
-    }
-
-    .project-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.07);
-    }
-
-    .project-title {
-      font-size: 20px;
-      margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .project-badge {
-      font-size: 11px;
-      background: #e6f8f5;
-      color: #168879;
-      border: 1px solid #b9e9df;
-      padding: 3px 9px;
-      border-radius: 20px;
-      letter-spacing: 1px;
-    }
-
-    .project-card p {
-      color: #647383;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .project-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 15px;
-      font-size: 13px;
-      font-weight: bold;
-      color: #168879;
-    }
-
-    .project-links a:hover {
-      text-decoration: underline;
-    }
-
-    .coming-soon {
-      display: inline-block;
-      font-size: 12px;
-      color: #647383;
-      background: #f1f5f9;
-      padding: 4px 9px;
-      border-radius: 20px;
-      margin-bottom: 12px;
-    }
-
-    /* EXPERIENCE AND EDUCATION */
-
-    .info-card {
-      background: white;
-      border: 1px solid #e2e9ee;
-      padding: 25px;
-      border-radius: 12px;
-      margin-bottom: 18px;
-    }
-
-    .info-card p {
-      color: #647383;
-      margin-top: 8px;
-    }
-
-    /* CONTACT */
-
-    .contact-box {
-      background: #eaf8f5;
-      padding: 35px;
-      border-radius: 12px;
-    }
-
-    .contact-box p {
-      color: #536272;
-      margin: 12px 0 22px;
-    }
-
-    /* FOOTER */
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #647383;
-      border-top: 1px solid #e2e9ee;
-      font-size: 13px;
-    }
-
-    /* MOBILE */
-
-    @media(max-width: 700px) {
-      .menu-toggle {
-        display: block;
-      }
-
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 75px;
-        left: 0;
-        right: 0;
-        background: white;
-        padding: 22px;
-        border-bottom: 1px solid #e2e9ee;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 18px;
-      }
-
-      .nav-links.open {
-        display: flex;
-      }
-
-      .projects-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        padding: 75px 0;
-      }
-
-      section {
-        padding: 55px 0;
-      }
-    }
-/* ORIGINAL BLUE THEME */
-.brand span,
-.hero h1 span {
-  color: #176b87;
-}
-
-.nav-links a:hover {
-  color: #176b87;
-}
-
-.nav-cta {
-  border-color: #b8cbd5;
-  color: #0d4e68;
-}
-
-.hero {
-  background: linear-gradient(135deg, #f1f6f8, #fbfcfd);
-}
-
-.tag {
-  background: #eaf3f6;
-  color: #0d4e68;
-}
-
-.btn {
-  background: #176b87;
-  color: white;
-  transition: 0.2s;
-}
-
-.btn:hover {
-  background: #0d4e68;
-  transform: translateY(-2px);
-}
-
-.btn-outline {
-  background: transparent;
-  border: 1px solid #b8cbd5;
-  color: #0d4e68;
-}
-
-/* HERO PHOTO LAYOUT */
-.hero-layout {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  align-items: center;
-  gap: 55px;
-}
-
-.hero-content {
-  max-width: 750px;
-}
-
-.profile-photo {
-  display: block;
-  width: 100%;
-  max-width: 350px;
-  height: 420px;
-  object-fit: cover;
-  object-position: center 25%;
-  justify-self: end;
-  border: 4px solid white;
-  border-radius: 14px;
-  box-shadow: 0 20px 45px rgba(19, 43, 59, 0.15);
-}
-
-/* PROJECT BADGE */
-.project-badge {
-  background: #eaf3f6;
-  color: #0d4e68;
-  border-color: #b8cbd5;
-}
-
-/* PROJECT BUTTONS */
-.project-links a {
-  display: inline-block;
-  padding: 10px 15px;
-  border-radius: 7px;
-  background: #176b87;
-  color: white;
-  transition: 0.2s;
-}
-
-.project-links a:hover {
-  background: #0d4e68;
-  text-decoration: none;
-  transform: translateY(-2px);
-}
-
-.coming-soon {
-  background: #f1f6f8;
-}
-
-/* CONTACT */
-.contact-box {
-  background: #f1f6f8;
-}
-
-/* RESPONSIVE PHOTO */
-@media(max-width: 700px) {
-  .hero-layout {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  .profile-photo {
-    justify-self: center;
-    max-width: 300px;
-    height: 350px;
-  }
-}
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <!-- NAVIGATION -->
+<header class="site-header">
+  <nav class="nav container">
+    <a href="#home" class="brand">Danish<span>.dev</span></a>
 
-  <header class="site-header">
-    <nav class="nav container">
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation" aria-expanded="false">☰</button>
 
-      <a href="#home" class="brand">
-        Danish<span>.dev</span>
-      </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-cta">Let's Connect</a>
+    </div>
+  </nav>
+</header>
 
-      <button
-        class="menu-toggle"
-        id="menuToggle"
-        aria-label="Toggle navigation"
-        aria-expanded="false">
-        ☰
-      </button>
-
-      <div class="nav-links" id="navLinks">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact" class="nav-cta">Let's Connect</a>
-      </div>
-
-    </nav>
-  </header>
-<!-- HERO -->
+<main>
 
 <section class="hero" id="home">
   <div class="container">
-
     <div class="hero-layout">
 
       <div class="hero-content">
+        <p class="eyebrow">PYTHON DEVELOPER | AI/ML ENTHUSIAST</p>
 
-        <span class="tag">
-          Python Developer | AI/ML Enthusiast
-        </span>
+        <h1>Hi, I'm Danish <span>Amir.</span></h1>
 
-        <h1>
-          Hi, I'm Danish <span>Amir.</span>
-        </h1>
-
-        <p>
-          I build Python applications and explore Artificial
-          Intelligence, Machine Learning and Generative AI.
-          I enjoy turning ideas into practical projects
-          and continuously improving my development skills.
+        <p class="hero-text">
+          I build Python applications and explore Artificial Intelligence,
+          Machine Learning and Generative AI. I enjoy turning ideas into
+          practical projects and continuously improving my development skills.
         </p>
 
-        <div class="hero-buttons">
-
-          <a href="#projects" class="btn">
-            Explore My Projects
+        <div class="hero-actions">
+          <a href="#projects" class="button primary">
+            Explore My Projects <span>↗</span>
           </a>
-
-          <a
-            href="https://github.com/amird8654-art"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-outline">
-            Visit GitHub
+          <a href="https://github.com/amird8654-art"
+             target="_blank" rel="noopener noreferrer"
+             class="button secondary">
+            Visit GitHub <span>↗</span>
           </a>
-
         </div>
 
+        <div class="quick-facts">
+          <div><strong>BCA</strong><span>ARTIFICIAL INTELLIGENCE</span></div>
+          <div><strong>8.84</strong><span>CGPA</span></div>
+          <div><strong>Python</strong><span>DEVELOPMENT</span></div>
+        </div>
       </div>
 
       <div class="hero-image">
-        <img
-          src="profile.webp"
-          alt="Danish Amir - Python Developer"
-          class="profile-photo">
+        <img src="profile.webp"
+             alt="Danish Amir - Python Developer"
+             class="profile-photo">
       </div>
 
     </div>
-
   </div>
 </section>
 
-          <p>
-            I build Python applications and explore Artificial
-            Intelligence, Machine Learning and Generative AI.
-            I enjoy turning ideas into practical projects
-            and continuously improving my development skills.
-          </p>
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">INTRODUCTION</p>
+      <h2>About Me</h2>
+      <p class="section-intro">A little introduction about my journey.</p>
+    </div>
 
-          <div class="hero-buttons">
-            <a href="#projects" class="btn">
-              Explore My Projects
-            </a>
+    <div class="about-grid">
+      <p class="about-lead">
+        I am a BCA Artificial Intelligence student interested in
+        Python development, Machine Learning and Generative AI.
+      </p>
 
-            <a
-              href="https://github.com/amird8654-art"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-outline">
-              Visit GitHub
-            </a>
-          </div>
+      <div class="about-detail">
+        <p>My focus is on building practical applications, strengthening programming fundamentals and learning modern AI technologies.</p>
+        <p>I believe in continuous learning, problem-solving and developing projects that solve real-world problems.</p>
 
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-
-    <section id="about">
-      <div class="container">
-
-        <h2 class="section-title">About Me</h2>
-
-        <p class="section-description">
-          A little introduction about my journey.
-        </p>
-
-        <div class="about-box">
-
-          <p>
-            I'm a BCA Artificial Intelligence student
-            interested in Python development, Machine Learning
-            and Generative AI.
-          </p>
-
-          <p>
-            My focus is on building practical applications,
-            strengthening programming fundamentals and
-            learning modern AI technologies.
-          </p>
-
-          <p>
-            I believe in continuous learning, problem-solving
-            and developing projects that solve real-world problems.
-          </p>
-
-          <p>
-            <strong>Education:</strong>
-            BCA Artificial Intelligence
-          </p>
-
-          <p>
-            <strong>University:</strong>
-            Arka Jain University
-          </p>
-
-          <p>
-            <strong>CGPA:</strong> 8.84
-          </p>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-
-    <section id="skills">
-      <div class="container">
-
-        <h2 class="section-title">Technical Skills</h2>
-
-        <p class="section-description">
-          Technologies and concepts I'm learning and working with.
-        </p>
-
-        <div class="skills-grid">
-          <span class="skill">Python</span>
-          <span class="skill">C</span>
-          <span class="skill">C++</span>
-          <span class="skill">OOP</span>
-          <span class="skill">Data Structures</span>
-          <span class="skill">Pandas</span>
-          <span class="skill">NumPy</span>
-          <span class="skill">Scikit-learn</span>
-          <span class="skill">Machine Learning</span>
-          <span class="skill">Generative AI</span>
-          <span class="skill">RAG</span>
-          <span class="skill">Gemini API</span>
-          <span class="skill">HTML5</span>
-          <span class="skill">CSS3</span>
-          <span class="skill">JavaScript</span>
-          <span class="skill">SQL Fundamentals</span>
-          <span class="skill">Git</span>
-          <span class="skill">GitHub</span>
-          <span class="skill">Streamlit</span>
-          <span class="skill">Supabase</span>
+        <div class="tags">
+          <span>Python</span>
+          <span>Machine Learning</span>
+          <span>Generative AI</span>
+          <span>Problem Solving</span>
         </div>
 
+        <p><strong>University:</strong> Arka Jain University</p>
+        <p><strong>Degree:</strong> BCA Artificial Intelligence</p>
+        <p><strong>CGPA:</strong> 8.84</p>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <!-- PROJECTS -->
+<section class="section section-soft" id="skills">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">MY EXPERTISE</p>
+      <h2>Technical Skills</h2>
+      <p class="section-intro">Technologies and concepts I'm learning and working with.</p>
+    </div>
 
-    <section id="projects">
-      <div class="container">
+    <div class="skills-grid">
+      <article class="skill-card"><div class="skill-icon">PY</div><h3>Python</h3><p>Programming and application development.</p></article>
+      <article class="skill-card"><div class="skill-icon">C</div><h3>C / C++</h3><p>Programming fundamentals and OOP.</p></article>
+      <article class="skill-card"><div class="skill-icon">DS</div><h3>Data Structures</h3><p>Data structures and algorithm fundamentals.</p></article>
+      <article class="skill-card"><div class="skill-icon">ML</div><h3>Machine Learning</h3><p>Scikit-learn, training and model evaluation.</p></article>
+      <article class="skill-card"><div class="skill-icon">AI</div><h3>Generative AI</h3><p>Gemini API and AI applications.</p></article>
+      <article class="skill-card"><div class="skill-icon">RG</div><h3>RAG</h3><p>Embeddings and semantic search concepts.</p></article>
+      <article class="skill-card"><div class="skill-icon">WD</div><h3>Web Development</h3><p>HTML5, CSS3 and JavaScript.</p></article>
+      <article class="skill-card"><div class="skill-icon">DB</div><h3>Data & Tools</h3><p>NumPy, Pandas, SQL, Git and GitHub.</p></article>
+    </div>
+    <p class="small-note">Also learning Streamlit and Supabase.</p>
+  </div>
+</section>
 
-        <h2 class="section-title">My Projects</h2>
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">MY WORK</p>
+      <h2>My Projects</h2>
+      <p class="section-intro">Practical projects exploring Python, AI and Machine Learning.</p>
+    </div>
 
-        <p class="section-description">
-          Practical projects exploring Python, AI and Machine Learning.
-        </p>
+    <div class="projects-grid">
 
-        <div class="projects-grid">
-
-          <!-- MINI RAG AI -->
-
-          <article class="project-card">
-
-            <h3 class="project-title">
-  Mini RAG AI Assistant
-  <span class="project-badge">DAK.AI</span>
-</h3>
-
-            <p>
-              An AI-powered document assistant built around
-              Retrieval-Augmented Generation (RAG), designed
-              to help users interact with document information.
-            </p>
-
-            <div class="project-links">
-              <a
-                href="https://github.com/amird8654-art/mini-rag-ai-assistant"
-                target="_blank"
-                rel="noopener noreferrer">
-                GitHub Repository →
-              </a>
-
-              <a
-                href="https://danish-rag-ai.streamlit.app/"
-                target="_blank"
-                rel="noopener noreferrer">
-                Live Demo →
-              </a>
-            </div>
-
-          </article>
-
-          <!-- DAK RESUME AI -->
-
-          <article class="project-card">
-
-            <h3 class="project-title">
-              DAK-Resume-AI <span class="project-badge">DRAI</span>
-            </h3>
-
-            <p>
-              An AI-based resume application project focused
-              on helping users work with and improve their
-              resumes using AI-powered features.
-            </p>
-
-            <div class="project-links">
-              <a
-                href="https://github.com/amird8654-art/-DAK-RESUME-AI"
-                target="_blank"
-                rel="noopener noreferrer">
-                GitHub Repository →
-              </a>
-
-              <a
-                href="https://unemsadrgckexvsgmhm4py.streamlit.app/"
-                target="_blank"
-                rel="noopener noreferrer">
-                Live Demo →
-              </a>
-            </div>
-
-          </article>
-
-          <!-- SPAM CLASSIFIER -->
-
-          <article class="project-card">
-
-            <h3 class="project-title">
-              Spam Message Classifier
-            </h3>
-
-            <p>
-              A Machine Learning practice project using
-              text processing and classification to identify
-              spam and non-spam messages.
-            </p>
-
-            <span class="coming-soon">
-              Learning Project
-            </span>
-
-          </article>
-
-          <!-- JOB BOARD -->
-
-          <article class="project-card">
-
-            <h3 class="project-title">
-              Job Board Platform
-            </h3>
-
-            <p>
-              A planned web development project designed
-              to connect job seekers with employment
-              opportunities.
-            </p>
-
-            <span class="coming-soon">
-              Planned Project
-            </span>
-
-          </article>
-
+      <article class="project-card featured">
+        <div class="project-top">
+          <span class="project-label">RETRIEVAL AUGMENTED GENERATION</span>
+          <span class="project-number">01</span>
         </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-
-    <section id="experience">
-      <div class="container">
-
-        <h2 class="section-title">Experience</h2>
-
-        <p class="section-description">
-          Internship exposure and learning experience.
-        </p>
-
-        <div class="info-card">
-
-          <h3>Tata BlueScope Steel</h3>
-
-          <p>
-            Internship exposure — approximately 1.5 months.
-          </p>
-
-          <p>
-            Worked on a ZPA-related project and explored
-            Generative AI concepts.
-          </p>
-
+        <h3>Mini RAG AI Assistant <span class="project-badge">DAK.AI</span></h3>
+        <p>An AI-powered document assistant using RAG, semantic search and Gemini to answer questions about uploaded documents.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Streamlit</span><span>Supabase</span><span>Gemini API</span><span>RAG</span>
         </div>
-
-      </div>
-    </section>
-
-    <!-- EDUCATION -->
-
-    <section id="education">
-      <div class="container">
-
-        <h2 class="section-title">Education</h2>
-
-        <div class="info-card">
-
-          <h3>Bachelor of Computer Applications (BCA)</h3>
-
-          <p>Artificial Intelligence</p>
-
-          <p>Arka Jain University</p>
-
-          <p><strong>CGPA: 8.84</strong></p>
-
+        <div class="project-links">
+          <a class="button primary" href="https://danish-rag-ai.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+          <a class="button secondary" href="https://github.com/amird8654-art/mini-rag-ai-assistant" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
+      </article>
 
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-
-    <section id="contact">
-      <div class="container">
-
-        <div class="contact-box">
-
-          <h2 class="section-title">Let's Connect</h2>
-
-          <p>
-            Interested in Python development, AI/ML projects
-            and learning opportunities. Feel free to explore
-            my work and connect with me on GitHub.
-          </p>
-
-          <a
-            href="https://github.com/amird8654-art"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn">
-            Connect on GitHub →
-          </a>
-
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-label">GENERATIVE AI</span>
+          <span class="project-number">02</span>
         </div>
+        <h3>DAK-RESUME-AI <span class="project-badge">DAK.AI</span></h3>
+        <p>An AI-powered resume assistant designed to help users analyse and improve their resumes.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Streamlit</span><span>Gemini API</span><span>Generative AI</span>
+        </div>
+        <div class="project-links">
+          <a class="button primary" href="https://unemsadrgckexvsgmhm4py.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+          <a class="button secondary" href="https://github.com/amird8654-art/-DAK-RESUME-AI" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
 
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-label">MACHINE LEARNING</span>
+          <span class="project-number">03</span>
+        </div>
+        <h3>Spam Message Classifier</h3>
+        <p>A Machine Learning practice project using text processing and classification to identify spam and non-spam messages.</p>
+        <div class="project-tech"><span>Python</span><span>Scikit-learn</span><span>NLP</span></div>
+        <p class="project-status">Learning Project</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <span class="project-label">WEB DEVELOPMENT</span>
+          <span class="project-number">04</span>
+        </div>
+        <h3>Job Board Platform</h3>
+        <p>A planned web development project designed to connect job seekers with employment opportunities.</p>
+        <div class="project-tech"><span>Web Development</span><span>Python</span></div>
+        <p class="project-status">Planned Project</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="experience">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">PRACTICAL LEARNING</p>
+      <h2>Experience</h2>
+      <p class="section-intro">Internship exposure and learning experience.</p>
+    </div>
+
+    <article class="experience-card">
+      <div class="experience-date">1.5 MONTHS<br><span>Internship exposure</span></div>
+      <div class="experience-content">
+        <h3>Tata BlueScope Steel</h3>
+        <p class="muted">ZPA-related project and Generative AI learning</p>
+        <ul>
+          <li>Gained exposure to a ZPA-related project.</li>
+          <li>Explored Generative AI concepts.</li>
+          <li>Learned about practical project workflows.</li>
+        </ul>
       </div>
-    </section>
+    </article>
+  </div>
+</section>
 
-  </main>
+<section class="section" id="education">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">ACADEMIC BACKGROUND</p>
+      <h2>Education</h2>
+    </div>
 
-  <!-- FOOTER -->
+    <div class="education-list">
+      <div>
+        <span class="education-year">Current</span>
+        <div>
+          <h3>Bachelor of Computer Applications</h3>
+          <p>Artificial Intelligence · Arka Jain University</p>
+        </div>
+        <strong>CGPA 8.84</strong>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <footer>
-    <p>
-      © 2026 Danish Amir. All Rights Reserved.
-    </p>
-    <p>
-      Built with HTML, CSS and JavaScript.
-    </p>
-  </footer>
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Let's <span>Connect.</span></h2>
+      <p>Interested in Python development, AI/ML projects and learning opportunities. Feel free to explore my work and connect with me on GitHub.</p>
+      <a href="https://github.com/amird8654-art" target="_blank" rel="noopener noreferrer" class="button light">Connect on GitHub ↗</a>
+      <div class="contact-meta">
+        <a href="https://github.com/amird8654-art" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <span>Python Developer · AI/ML Enthusiast</span>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <!-- MOBILE MENU JAVASCRIPT -->
+</main>
 
-  <script>
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
+<footer class="footer">
+  <div class="container">
+    <span>© 2026 Danish Amir. All Rights Reserved.</span>
+    <span>Built with HTML, CSS and JavaScript.</span>
+  </div>
+</footer>
 
-    if (menuToggle && navLinks) {
-
-      menuToggle.addEventListener("click", () => {
-
-        const isOpen = navLinks.classList.toggle("open");
-
-        menuToggle.setAttribute("aria-expanded", isOpen);
-
-        menuToggle.textContent = isOpen ? "✕" : "☰";
-
-      });
-
-      navLinks.querySelectorAll("a").forEach(link => {
-
-        link.addEventListener("click", () => {
-
-          navLinks.classList.remove("open");
-
-          menuToggle.textContent = "☰";
-
-          menuToggle.setAttribute("aria-expanded", "false");
-
-        });
-
-      });
-
-    }
-  </script>
-
+<script src="script.js"></script>
 </body>
 </html>
